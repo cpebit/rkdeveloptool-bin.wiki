@@ -8,23 +8,6 @@
 - Leave everything default (WinUSB driver) and click "Install driver"
 - Wait a while until the generic USB driver is installed and you're done.
 
-```
-Linux
-
-sudo ./bin/rkdeveloptool_linux wl 0 <image file>
-sudo ./bin/rkdeveloptool_linux rd
-
-macOS
-
-sudo ./bin/rkdeveloptool_macos wl 0 <image file>
-sudo ./bin/rkdeveloptool_macos rd
-
-Windows
-
-bin/rkdeveloptool_windows.exe wl 0 <image file>
-bin/rkdeveloptool_windows.exe rd
-```
-
 # Maskrom mode
 - Plug the device via USB.
 - For the RK3308: Hold the reset button for 10 seconds, the LED should go off.
