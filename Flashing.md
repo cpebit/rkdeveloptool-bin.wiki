@@ -14,4 +14,4 @@
   For the RV1109: Press and hold the button while plugging in the USB cable.
 - Now AAWireless is in maskrom mode
 - Unpack image file (gz)
-- Start a cmd window (don't use PowerShell), cd into the unzipped directory and run `flash_<windows/linux/macos>.bat/sh <rk3308 or rv1109> <image>`
+- Start a cmd window (don't use PowerShell for Windows), cd into the unzipped directory and run `flash_<windows/linux/macos>.bat/sh <rk3308 or rv1109> <image>`
