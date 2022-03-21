@@ -6,9 +6,11 @@
 - In Zadig do: Options --> list all devices.
 - Select "Unknown device xxx" and validate the USB id is 2207 330E for RK3308 or 2207 110B for the RV1109 based boards.
 - Leave everything default (WinUSB driver) and click "Install driver"
-- Wait a while until the generic USB driver is installed and you're done.
+- Wait a while until the generic USB driver is installed.
+- Download and install the Microsoft Visual C++ Redistributable: https://aka.ms/vs/16/release/vc_redist.x64.exe
 
 # Flashing
+- Download the flash tool: https://github.com/Snirpo/rkdeveloptool/releases/download/1.0/rkdeveloptool-windows.zip and unzip somewhere.
 - Plug the device via USB.
 - For the RK3308: Hold the reset button for 10 seconds, the LED should go off.
   For the RV1109: Press and hold the button while plugging in the USB cable.
