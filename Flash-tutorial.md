@@ -8,7 +8,7 @@
 - Leave everything default (WinUSB driver) and click "Install driver"
 - Wait a while until the generic USB driver is installed and you're done.
 
-# Maskrom mode
+# Flashing
 - Plug the device via USB.
 - For the RK3308: Hold the reset button for 10 seconds, the LED should go off.
   For the RV1109: Press and hold the button while plugging in the USB cable.
