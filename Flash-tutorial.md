@@ -1,5 +1,4 @@
-# USB driver setup (you only have to do this once)
-## Windows:
+# USB driver setup for Windows (you only have to do this once)
 - For setting up the generic usb driver we need Zadig, download here: https://zadig.akeo.ie/
 - Start Zadig.
 - Put AAWireless in maskrom mode, see below.
