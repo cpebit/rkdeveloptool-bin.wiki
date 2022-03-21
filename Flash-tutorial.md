@@ -17,6 +17,12 @@
 - Unpack image file (gz)
 - Flash image
 ```
-Windows - start a cmd window (don't use PowerShell) and run: flash_windows.bat <rk3308 or rv1109> <unpacked image file>
-Linux - flash_linux.sh <rk3308 or rv1109> <unpacked image file>
-MacOS - flash_macos.sh <rk3308 or rv1109> <unpacked image file>
+Windows
+start a cmd window (don't use PowerShell) and run: flash_windows.bat <rk3308 or rv1109> <unpacked image file>
+
+Linux
+flash_linux.sh <rk3308 or rv1109> <unpacked image file>
+
+MacOS
+flash_macos.sh <rk3308 or rv1109> <unpacked image file>
+```
