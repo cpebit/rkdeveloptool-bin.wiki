@@ -1,7 +1,9 @@
 # USB driver setup for Windows (you only have to do this once)
 - For setting up the generic usb driver we need Zadig, download here: https://zadig.akeo.ie/
 - Start Zadig.
-- Put AAWireless in maskrom mode, see below.
+- Plug the device via USB.
+- For the RK3308: Hold the reset button for 10 seconds, the LED should go off.
+- For the RV1109: Press and hold the button while plugging in the USB cable.
 - In Zadig do: Options --> list all devices.
 - Select "Unknown device xxx" and validate the USB id is 2207 330E for RK3308 or 2207 110B for the RV1109 based boards.
 - Leave everything default (WinUSB driver) and click "Install driver"
